@@ -1,0 +1,6 @@
+C:\Users\david\source\repos\GrannyMultiplayer\GrannyMultiplayer\bin\x64\Release\GrannyMultiplayer.dll
+C:\Users\david\source\repos\GrannyMultiplayer\GrannyMultiplayer\bin\x64\Release\GrannyMultiplayer.pdb
+C:\Users\david\source\repos\GrannyMultiplayer\GrannyMultiplayer\obj\x64\Release\GrannyMultiplayer.csproj.AssemblyReference.cache
+C:\Users\david\source\repos\GrannyMultiplayer\GrannyMultiplayer\obj\x64\Release\GrannyMultiplayer.csproj.CoreCompileInputs.cache
+C:\Users\david\source\repos\GrannyMultiplayer\GrannyMultiplayer\obj\x64\Release\GrannyMultiplayer.dll
+C:\Users\david\source\repos\GrannyMultiplayer\GrannyMultiplayer\obj\x64\Release\GrannyMultiplayer.pdb
